@@ -1,1 +1,1 @@
-[[wtf|files/pdf/Project-Self-Service-Store-D18-Navision.pdf]]
+[Intro.pdf](http://Dachshund77.github.io/NavProject/files/pdf/Project-Self-Service-Store-D18-Navision.pdf)
