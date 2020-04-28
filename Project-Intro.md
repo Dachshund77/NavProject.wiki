@@ -1,1 +1,1 @@
-[[/files/pdf/Project Self Service Store D18 Navision.pdf|ALT TEXT]]
+[[wtf|files/pdf/Project-Self-Service-Store-D18-Navision.pdf]]
