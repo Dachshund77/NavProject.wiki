@@ -1,1 +1,1 @@
-[Intro.pdf](http://Dachshund77.github.io/NavProject/files/pdf/Project-Self-Service-Store-D18-Navision.pdf)
+[Intro.pdf](https://github.com/Dachshund77/NavProject/blob/master/files/pdf/Project-Self-Service-Store-D18-Navision.pdf)
